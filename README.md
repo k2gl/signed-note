@@ -105,6 +105,10 @@ The output is byte-for-byte what Go's `note.Sign` produces (checked against the
 - **Ed25519 is the standard.** `VerifierKey::fromString()` / `SignerKey` handle the
   Ed25519 key strings from Go's `note` package; `fromPem()` covers ECDSA/RSA logs.
 
+## Further reading
+
+- [Verifying log checkpoints](docs/checkpoint-policy.md)
+
 ## License
 
 MIT.
